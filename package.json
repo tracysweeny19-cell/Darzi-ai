@@ -1,6 +1,6 @@
 {
   "name": "darzi-ai",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -8,5 +8,8 @@
   },
   "engines": {
     "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "mysql2": "3.27.0"
   }
 }
